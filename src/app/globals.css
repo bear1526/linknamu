@@ -11,18 +11,18 @@
 }
 
 html {
-  background: #fdf1e3;
+  background: #e8f4fd;
 }
 
-/* 크림색 -> 살구색 배경. 화면에 고정해 스크롤해도 그라데이션이 끊기지 않게 합니다. */
+/* 흰빛 하늘색 -> 하늘색 배경. 화면에 고정해 스크롤해도 그라데이션이 끊기지 않게 합니다. */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(60rem 40rem at 10% 0%, #fffaf0 0%, transparent 65%),
-    radial-gradient(45rem 40rem at 100% 45%, #ffd3b8 0%, transparent 65%),
-    radial-gradient(40rem 35rem at 0% 90%, #ffe3c2 0%, transparent 65%),
-    linear-gradient(165deg, #fef8ec 0%, #fdeada 50%, #fbd5bd 100%);
+    radial-gradient(60rem 40rem at 10% 0%, #fbfeff 0%, transparent 65%),
+    radial-gradient(45rem 40rem at 100% 45%, #b5dcfa 0%, transparent 65%),
+    radial-gradient(40rem 35rem at 0% 90%, #cdeaf8 0%, transparent 65%),
+    linear-gradient(165deg, #f5fbff 0%, #dceffc 50%, #b9dcf7 100%);
 }
